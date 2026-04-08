@@ -8,7 +8,7 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Quartz 4",
+    pageTitle: "Kaz's Vault",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
@@ -29,26 +29,44 @@ const config: QuartzConfig = {
       },
       colors: {
         lightMode: {
-          light: "#faf8f8",
-          lightgray: "#e5e5e5",
-          gray: "#b8b8b8",
-          darkgray: "#4e4e4e",
-          dark: "#2b2b2b",
-          secondary: "#284b63",
-          tertiary: "#84a59d",
+          light: "#fff8f0", 
+          // ^ background
+          lightgray: "#669bbc",
+          // ^^ bar accents
+          gray: "#669bbc",
+          // ^^ search bar text
+          darkgray: "#92140c",
+          // ^^ text and icons
+          dark: "#1e1e24",
+          // ^^ Titles
+          secondary: "#111d4a",
+          // ^^ links and highlights
+          tertiary: "#c1121f",
+          // ^^ secondary accents
           highlight: "rgba(143, 159, 169, 0.15)",
+          // ^ code block background and other highlights
           textHighlight: "#fff23688",
+          // ^ yellow text highlight, used in search results and when highlighting text with the cursor
         },
         darkMode: {
-          light: "#161618",
-          lightgray: "#393639",
-          gray: "#646464",
-          darkgray: "#d4d4d4",
-          dark: "#ebebec",
-          secondary: "#7b97aa",
+         light: "#280213", 
+          // ^ background
+          lightgray: "#790a44",
+          // ^^ bar accents
+          gray: "#790a44",
+          // ^^ search bar text
+          darkgray: "#f9ce75",
+          // ^^ text and icons
+          dark: "#f9ce75",
+          // ^^ Titles
+          secondary: "#c9cba3",
+          // ^^ links and highlights
           tertiary: "#84a59d",
+          // ^^ secondary accents
           highlight: "rgba(143, 159, 169, 0.15)",
-          textHighlight: "#b3aa0288",
+          // ^ code block background and other highlights
+          textHighlight: "#fff23688",
+          // ^ yellow text highlight, used in search results and when highlighting text with the cursor
         },
       },
     },
